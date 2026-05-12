@@ -1,7 +1,7 @@
 {
-  "name": "custom-toc-text",
+  "name": "custom-toc-heading-label",
   "version": "1.0.0",
-  "description": "Custom TOC Text for Gutenberg headings",
+  "description": "Custom TOC heading labels for Gutenberg headings",
   "main": "build/index.js",
   "scripts": {
     "build": "wp-scripts build",
