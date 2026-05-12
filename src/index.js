@@ -80,7 +80,7 @@ const withInspectorControls = createHigherOrderComponent( ( BlockEdit ) => {
 				<BlockEdit { ...props } />
 				<InspectorAdvancedControls>
 					<TextControl
-						label="Heading Label"
+						label="Custom ToC Heading Label"
 						value={ getHeadingLabel( attributes ) }
 						onChange={ setHeadingLabel( setAttributes ) }
 						help="Custom heading label for table of contents output."
